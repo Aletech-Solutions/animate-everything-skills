@@ -1,6 +1,6 @@
-# animate-all-things
+# animate-everything-skills
 
-Every animation agent skill worth having, in one folder, behind one router skill.
+Every animation agent skill worth having, in one folder, behind one router skill (`animate-all-things`).
 
 - **`skills/animate-all-things/`**: the router. It's the only skill installed globally. It picks the right
   skill for the task (local first, then vendored) and tells the agent to read and follow it.
