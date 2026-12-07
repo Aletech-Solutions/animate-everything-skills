@@ -47,9 +47,13 @@ skill's own relative links (`references/…`, `../other-skill/…`, `scripts/…
 
 ## Skills by medium
 
+### Made by Aletech-Solutions (github.com/Aletech-Solutions)
+
+The user's own skills, tuned to this machine; first choice when one fits: `animated-asset`, `rpg-character`, `full-character`, `unimate-animate`, `h3-reference-scenes`, `pixel-art`, `minimax-h3-video`, `higgsfield-swapper`, `director`, `h3-prompt-writing`, `game-vfx`, `godot-dev`, `threejs-game`.
+
 ### Blender and DCC 3D animation, rigging, cameras, simulation
 
-Local skills (invoke by name): `animated-asset` (rigged, animated voxel creature from a one-line idea (headless Blender, 13 clips)); `rpg-character` (rigged voxel humanoid with a full RPG animation set); `full-character` (any 3D character: mesh -> auto-rig -> text-to-motion clips -> game-ready GLB); `unimate-animate` (text-to-animation for an already rigged GLB/FBX (UniMate)); `h3-reference-scenes` (headless Blender reference scenes for MiniMax H3)
+Local skills (invoke by name): `animated-asset` (rigged, animated voxel creature from a one-line idea (headless Blender, 13 clips); by Aletech-Solutions); `rpg-character` (rigged voxel humanoid with a full RPG animation set; by Aletech-Solutions); `full-character` (any 3D character: mesh -> auto-rig -> text-to-motion clips -> game-ready GLB; by Aletech-Solutions); `unimate-animate` (text-to-animation for an already rigged GLB/FBX (UniMate); by Aletech-Solutions); `h3-reference-scenes` (headless Blender reference scenes for MiniMax H3; by Aletech-Solutions)
 
 - `vendor/roble3-cc-blender/plugin/skills/animation-quality-gate/SKILL.md` — Validate Blender animation attempts before accepting them by rendering contact sheets, checking silhouette stability, flicker, framing, subject…
 - `vendor/roble3-cc-blender/plugin/skills/blender-animation/SKILL.md` — Animate objects, cameras, lights, and properties in Blender — keyframes, F-curves, easing (Bezier, Linear, Sine, Bounce, Elastic), shape keys (morph…
@@ -76,7 +80,7 @@ Local skills (invoke by name): `animated-asset` (rigged, animated voxel creature
 
 ### Game-engine animation (Godot, Unity, Unreal, Roblox)
 
-Local skills (invoke by name): `game-vfx` (game VFX (particles, hit effects)); `godot-dev` (Godot 4 from the command line (AnimationPlayer included)); `threejs-game` (three.js browser games (animation mixer, clips))
+Local skills (invoke by name): `game-vfx` (game VFX (particles, hit effects); by Aletech-Solutions); `godot-dev` (Godot 4 from the command line (AnimationPlayer included); by Aletech-Solutions); `threejs-game` (three.js browser games (animation mixer, clips); by Aletech-Solutions)
 
 - `vendor/gamedev-skills/skills/disciplines/camera-systems/SKILL.md` — Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit,…
 - `vendor/gamedev-skills/skills/godot/godot-animation/SKILL.md` — Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, with a headless state test. Use…
@@ -158,7 +162,7 @@ Local skills (invoke by name): `animate` (procedural single-file canvas animatio
 
 ### 2D sprites, sprite sheets and 2D animation
 
-Local skills (invoke by name): `pixelcore` (lit, layered pixel-art scenes, loops and animated characters on a WebGL2 engine); `pixel-art` (pixel sprites and sprite sheets on ComfyUI)
+Local skills (invoke by name): `pixelcore` (lit, layered pixel-art scenes, loops and animated characters on a WebGL2 engine); `pixel-art` (pixel sprites and sprite sheets on ComfyUI; by Aletech-Solutions)
 
 - `vendor/agent-sprite-forge/skills/generate2dsprite/SKILL.md` — Make game-ready 2D characters, creatures, props, icons and FX as master stills, sprite sheets or animation clips. Plan size, motion and finish;…
 - `vendor/agent-sprite-forge/skills/video2dsprite/SKILL.md` — Turn one approved master still into a character's whole animated sprite set - one image-to-video clip per action (idle, walk, run, attack, jump,…
@@ -192,7 +196,7 @@ Local skills (invoke by name): `slack-gif-creator` (animated GIFs sized for Slac
 
 ### AI video generation (local models)
 
-Local skills (invoke by name): `minimax-h3-video` (local MiniMax H3 video with native audio (r2v, i2v, t2v)); `higgsfield-swapper` (character swap into a real clip on H3); `director` (direct a multi-shot generated episode end to end); `h3-prompt-writing` (write H3 video prompts)
+Local skills (invoke by name): `minimax-h3-video` (local MiniMax H3 video with native audio (r2v, i2v, t2v); by Aletech-Solutions); `higgsfield-swapper` (character swap into a real clip on H3; by Aletech-Solutions); `director` (direct a multi-shot generated episode end to end; by Aletech-Solutions); `h3-prompt-writing` (write H3 video prompts; by Aletech-Solutions)
 
 
 ## Keeping it current
