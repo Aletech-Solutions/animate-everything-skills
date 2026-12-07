@@ -1,0 +1,38 @@
+# Generation 1 — three cuts in one render (10 s). Head block from _head.txt is prepended.
+
+STORY AND SHOTS (10 seconds, three cuts)
+
+Opening shot (00:00.000): wide shot of THE SOLARPUNK FIELD from Image 3, THE HOST small in the
+lower third at the workbench, THE JUNK DECK leaning against the bench at her side, leaves moving
+in a light wind. Camera locked. One beat of hands, no dialogue.
+
+[Shot 2] At 00:04.500, cut to a medium close-up: her gloved hands and the copper coil ring in
+frame, a rope coil soft in the lower foreground, her face three-quarter on the upper left
+intersection. Slow push-in, finished before she speaks. Warm, smiling, (S1):
+<d>[English] Solar Day one. Today we build a hoverboard — out of junk.</d>
+Her lips close.
+
+[Shot 3] At 00:08.000, cut to a tight close-up of her face, chin on the lower third, camera
+locked, the field behind her soft. Quiet, certain, (S1):
+<d>[English] Every part of it is already someone else's mistake.</d>
+Hold her face as the clip ends.
+
+DIRECTION
+Three shots, two cuts. Shot 1 is the wide, locked, one beat of hands — the place and the scale.
+Shot 2 is the working framing, the push-in already done, the pride audible. Shot 3 is the hook,
+face only, no move. The emotion is confidence and welcome. Leaves, light and her hand move at
+real speed. NO slow motion.
+
+AUDIO
+Shot 1: wind through leaves, distant birds. Shot 2: the low soft hum of THE JUNK DECK, cloth
+brushing wood. Shot 3: the ambience thinning, the hum still present. Dialogue close and dry in
+the mix, continuous across the cuts. No music. No other dialogue.
+
+CONSTRAINTS
+THE HOST matches Image 1 exactly and THE JUNK DECK matches Image 2 exactly. EXACTLY ONE person;
+NO other people, figures or silhouettes anywhere — not in the background, the fields or the city.
+No readable text anywhere on screen, no signs, no logos, no subtitles, no watermark. Only (S1)
+speaks, exactly these words, in English, verbatim, with the voice core above, continuous across
+the cuts. If it sounds flat, neutral or like a news reader, it is WRONG. One speaker per shot.
+Exactly three shots, two cuts, and no cut inside a spoken line. Eyeline stays on the same side of
+the axis. NO slow motion, no morphing, anime style throughout.

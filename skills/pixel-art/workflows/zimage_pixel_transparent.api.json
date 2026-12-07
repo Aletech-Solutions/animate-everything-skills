@@ -1,0 +1,328 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Model"
+    },
+    "inputs": {
+      "unet_name": "z_image_turbo_bf16.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "LoRA"
+    },
+    "inputs": {
+      "lora_name": "pixel_art_style_z_image_turbo.safetensors",
+      "strength_model": 0.8,
+      "model": [
+        "1",
+        0
+      ]
+    }
+  },
+  "3": {
+    "class_type": "ModelSamplingAuraFlow",
+    "_meta": {
+      "title": "Shift"
+    },
+    "inputs": {
+      "shift": 3,
+      "model": [
+        "2",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Text Encoder"
+    },
+    "inputs": {
+      "clip_name": "qwen_3_4b.safetensors",
+      "type": "lumina2",
+      "device": "default"
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Prompt"
+    },
+    "inputs": {
+      "text": "pixel art, a knight with a blue cape, full body, solid flat green background",
+      "clip": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "Negative"
+    },
+    "inputs": {
+      "conditioning": [
+        "5",
+        0
+      ]
+    }
+  },
+  "7": {
+    "class_type": "EmptySD3LatentImage",
+    "_meta": {
+      "title": "Size"
+    },
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    }
+  },
+  "8": {
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "Sampler"
+    },
+    "inputs": {
+      "seed": 42,
+      "steps": 8,
+      "cfg": 1,
+      "sampler_name": "res_multistep",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "3",
+        0
+      ],
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "6",
+        0
+      ],
+      "latent_image": [
+        "7",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "VAE"
+    },
+    "inputs": {
+      "vae_name": "ae.safetensors"
+    }
+  },
+  "10": {
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "Decode"
+    },
+    "inputs": {
+      "samples": [
+        "8",
+        0
+      ],
+      "vae": [
+        "9",
+        0
+      ]
+    }
+  },
+  "50": {
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Pixel Size"
+    },
+    "inputs": {
+      "value": 8
+    }
+  },
+  "51": {
+    "class_type": "AIPixelArtEnhancer",
+    "_meta": {
+      "title": "Pixelate"
+    },
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "pixel_size": [
+        "50",
+        0
+      ],
+      "conversion_method": "most_frequent",
+      "color_quantization": 16,
+      "dithering_strength": 0.0,
+      "palette_extraction": "median_cut",
+      "color_matching_space": "rgb",
+      "contrast_boost": 1.0,
+      "saturation_boost": 1.0,
+      "preserve_details": true,
+      "anti_aliasing": false,
+      "batch_processing": true,
+      "color_similarity_threshold": 30,
+      "enable_ai_enhancement": true,
+      "noise_reduction": 0.3,
+      "edge_enhancement": 0.5
+    }
+  },
+  "52": {
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Inverse Pixel Size"
+    },
+    "inputs": {
+      "expression": "1 / a",
+      "values.a": [
+        "50",
+        0
+      ]
+    }
+  },
+  "53": {
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Raw"
+    },
+    "inputs": {
+      "filename_prefix": "pixel/zimage_transparent_raw",
+      "images": [
+        "10",
+        0
+      ]
+    }
+  },
+  "54": {
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Preview"
+    },
+    "inputs": {
+      "filename_prefix": "pixel/zimage_transparent_preview",
+      "images": [
+        "51",
+        0
+      ]
+    }
+  },
+  "55": {
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Palette"
+    },
+    "inputs": {
+      "filename_prefix": "pixel/zimage_transparent_palette",
+      "images": [
+        "51",
+        2
+      ]
+    }
+  },
+  "60": {
+    "class_type": "LoadBackgroundRemovalModel",
+    "_meta": {
+      "title": "Load RMBG"
+    },
+    "inputs": {
+      "bg_removal_name": "birefnet.safetensors"
+    }
+  },
+  "61": {
+    "class_type": "RemoveBackground",
+    "_meta": {
+      "title": "Remove Background"
+    },
+    "inputs": {
+      "bg_removal_model": [
+        "60",
+        0
+      ],
+      "image": [
+        "10",
+        0
+      ]
+    }
+  },
+  "62": {
+    "class_type": "ThresholdMask",
+    "_meta": {
+      "title": "Alpha Threshold"
+    },
+    "inputs": {
+      "value": 0.5,
+      "mask": [
+        "61",
+        0
+      ]
+    }
+  },
+  "63": {
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "Invert Mask"
+    },
+    "inputs": {
+      "mask": [
+        "62",
+        0
+      ]
+    }
+  },
+  "64": {
+    "class_type": "JoinImageWithAlpha",
+    "_meta": {
+      "title": "Join Alpha"
+    },
+    "inputs": {
+      "image": [
+        "51",
+        0
+      ],
+      "alpha": [
+        "63",
+        0
+      ]
+    }
+  },
+  "56": {
+    "class_type": "ImageScaleBy",
+    "_meta": {
+      "title": "Downscale"
+    },
+    "inputs": {
+      "image": [
+        "64",
+        0
+      ],
+      "upscale_method": "nearest-exact",
+      "scale_by": [
+        "52",
+        0
+      ]
+    }
+  },
+  "57": {
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Pixel"
+    },
+    "inputs": {
+      "filename_prefix": "pixel/zimage_transparent",
+      "images": [
+        "56",
+        0
+      ]
+    }
+  }
+}

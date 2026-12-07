@@ -1,0 +1,107 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Image"
+    },
+    "inputs": {
+      "image": "example.png"
+    }
+  },
+  "2": {
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Detector"
+    },
+    "inputs": {
+      "unet_name": "rt_detr_v4-x-hgnet_fp16.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "3": {
+    "class_type": "RTDETR_detect",
+    "_meta": {
+      "title": "Detect"
+    },
+    "inputs": {
+      "threshold": 0.2,
+      "class_name": "person",
+      "max_detections": 64,
+      "model": [
+        "2",
+        0
+      ],
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "SDPose"
+    },
+    "inputs": {
+      "ckpt_name": "sdpose_wholebody_fp16.safetensors"
+    }
+  },
+  "5": {
+    "class_type": "SDPoseKeypointExtractor",
+    "_meta": {
+      "title": "Keypoints"
+    },
+    "inputs": {
+      "batch_size": 16,
+      "model": [
+        "4",
+        0
+      ],
+      "vae": [
+        "4",
+        2
+      ],
+      "image": [
+        "1",
+        0
+      ],
+      "bboxes": [
+        "3",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "SDPoseDrawKeypoints",
+    "_meta": {
+      "title": "Draw"
+    },
+    "inputs": {
+      "draw_body": true,
+      "draw_hands": true,
+      "draw_face": false,
+      "draw_feet": true,
+      "stick_width": 4,
+      "face_point_size": 3,
+      "score_threshold": 0.3,
+      "draw_head": true,
+      "keypoints": [
+        "5",
+        0
+      ]
+    }
+  },
+  "7": {
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save"
+    },
+    "inputs": {
+      "filename_prefix": "pixel/pose_extract",
+      "images": [
+        "6",
+        0
+      ]
+    }
+  }
+}

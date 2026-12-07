@@ -1,0 +1,328 @@
+{
+ "name": "rooftop",
+ "aspect": "16:9",
+ "megapixels": 0.4,
+ "look": "clay",
+ "time": "golden",
+ "set": {
+  "ground": {
+   "size": [
+    14,
+    10
+   ],
+   "color": "#9c968a"
+  },
+  "objects": [
+   {
+    "name": "parapet_N",
+    "kind": "box",
+    "size": [
+     14,
+     0.25,
+     1.05
+    ],
+    "at": [
+     0,
+     4.9
+    ],
+    "color": "#b9b2a4",
+    "desc": "low concrete parapet walls with a thin metal safety railing on top"
+   },
+   {
+    "name": "parapet_E",
+    "kind": "box",
+    "size": [
+     0.25,
+     10,
+     1.05
+    ],
+    "at": [
+     6.9,
+     0
+    ],
+    "color": "#b9b2a4",
+    "desc": "low concrete parapet walls with a thin metal safety railing on top"
+   },
+   {
+    "name": "parapet_W",
+    "kind": "box",
+    "size": [
+     0.25,
+     10,
+     1.05
+    ],
+    "at": [
+     -6.9,
+     0
+    ],
+    "color": "#b9b2a4",
+    "desc": "low concrete parapet walls with a thin metal safety railing on top"
+   },
+   {
+    "name": "stair_hut",
+    "kind": "box",
+    "size": [
+     2.6,
+     2.2,
+     2.6
+    ],
+    "at": [
+     -4.6,
+     -2.8
+    ],
+    "color": "#a7a196",
+    "desc": "a small concrete stairwell hut with a metal door"
+   },
+   {
+    "name": "door",
+    "kind": "box",
+    "size": [
+     0.9,
+     0.05,
+     2.0
+    ],
+    "at": [
+     -4.6,
+     -1.68
+    ],
+    "color": "#5b5048",
+    "desc": "a small concrete stairwell hut with a metal door"
+   },
+   {
+    "name": "water_tank",
+    "kind": "cylinder",
+    "size": [
+     1.8,
+     1.8,
+     2.2
+    ],
+    "at": [
+     4.8,
+     3.2
+    ],
+    "z": 0.9,
+    "color": "#8b7f70",
+    "desc": "a weathered rooftop water tank on a steel frame"
+   },
+   {
+    "name": "tank_legs",
+    "kind": "box",
+    "size": [
+     1.4,
+     1.4,
+     0.9
+    ],
+    "at": [
+     4.8,
+     3.2
+    ],
+    "color": "#5d5650",
+    "desc": "a weathered rooftop water tank on a steel frame"
+   },
+   {
+    "name": "ac_unit",
+    "kind": "box",
+    "size": [
+     1.0,
+     0.7,
+     0.8
+    ],
+    "at": [
+     2.2,
+     4.2
+    ],
+    "color": "#c9c6bf",
+    "repeat": 2,
+    "step": [
+     1.3,
+     0
+    ],
+    "desc": "air-conditioner outdoor units"
+   },
+   {
+    "name": "bench",
+    "kind": "box",
+    "size": [
+     1.6,
+     0.45,
+     0.45
+    ],
+    "at": [
+     0.6,
+     3.6
+    ],
+    "color": "#7a5a3c",
+    "desc": "an old wooden bench"
+   },
+   {
+    "name": "tower_A",
+    "kind": "box",
+    "size": [
+     8,
+     8,
+     30
+    ],
+    "at": [
+     -10,
+     22
+    ],
+    "z": -12,
+    "color": "#8e9aa6",
+    "desc": "distant high-rise buildings with many lit windows"
+   },
+   {
+    "name": "tower_B",
+    "kind": "box",
+    "size": [
+     6,
+     6,
+     22
+    ],
+    "at": [
+     6,
+     26
+    ],
+    "z": -12,
+    "color": "#a3aab3",
+    "desc": "distant high-rise buildings with many lit windows"
+   },
+   {
+    "name": "tower_C",
+    "kind": "box",
+    "size": [
+     10,
+     7,
+     16
+    ],
+    "at": [
+     20,
+     18
+    ],
+    "z": -12,
+    "color": "#7f8a96",
+    "desc": "distant high-rise buildings with many lit windows"
+   }
+  ]
+ },
+ "characters": [
+  {
+   "name": "A",
+   "height": 1.62,
+   "at": [
+    0.2,
+    4.1
+   ],
+   "face": "B",
+   "color": "#d9573b"
+  },
+  {
+   "name": "B",
+   "height": 1.78,
+   "at": [
+    1.6,
+    2.9
+   ],
+   "face": "A",
+   "color": "#3b7fd9"
+  }
+ ],
+ "stills": [
+  {
+   "name": "env_wide",
+   "pos": [
+    -2.5,
+    -4.2,
+    1.6
+   ],
+   "look": [
+    1.5,
+    4.5,
+    1.6
+   ],
+   "lens": 24,
+   "empty": true
+  },
+  {
+   "name": "blocking",
+   "pos": [
+    -1.6,
+    -1.4,
+    1.5
+   ],
+   "look": [
+    0.9,
+    3.5,
+    1.3
+   ],
+   "lens": 32
+  },
+  {
+   "name": "ots_B",
+   "pos": {
+    "behind": "B",
+    "toward": "A",
+    "dist": 1.3,
+    "side": 0.35
+   },
+   "look": {
+    "char": "A",
+    "z": 1.45
+   },
+   "lens": 40
+  }
+ ],
+ "move": {
+  "seconds": 5,
+  "keys": [
+   {
+    "t": 0,
+    "pos": [
+     -3.0,
+     -3.5,
+     1.6
+    ],
+    "look": [
+     0.9,
+     3.5,
+     1.3
+    ],
+    "lens": 28
+   },
+   {
+    "t": 1,
+    "pos": [
+     -0.6,
+     0.6,
+     1.45
+    ],
+    "look": [
+     0.9,
+     3.5,
+     1.35
+    ],
+    "lens": 35
+   }
+  ],
+  "hide": [
+   "B"
+  ]
+ },
+ "h3": {
+  "seconds": 5,
+  "character_refs": [
+   {
+    "image": "hero_ref.png",
+    "who": "the young woman in the long red coat"
+   }
+  ],
+  "plates": [
+   {
+    "name": "env_wide",
+    "role": "environment"
+   }
+  ],
+  "use_move": true,
+  "prompt_file": "prompt.txt"
+ },
+ "set_desc": "the flat concrete rooftop of an old Tokyo apartment building at golden hour, with the city skyline behind it"
+}
