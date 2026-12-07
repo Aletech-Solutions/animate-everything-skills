@@ -1,0 +1,19 @@
+REFERENCES
+<Subject 1> is the young woman in the long red coat from <Picture 1> - fully_preserved: same face, long black hair, red coat and white shirt.
+<Subject 2> is the rooftop from <Picture 2> - fully_preserved: same concrete parapet with metal railing, water tank on its steel frame, air-conditioner units, wooden bench and the skyline at golden hour.
+<Video 1> (camera movement): partially_preserved - follow its camera path and speed exactly: a slow forward push across the roof that ends closer to the bench area; it is a grey 3D layout render, so take nothing of its look, colours or shapes.
+
+SCENE
+The rooftop of <Subject 2> at golden hour. <Subject 1> stands near the wooden bench by the railing, the city glowing behind her. Anime rendering consistent with <Picture 2>.
+
+STORY AND SHOTS
+One continuous shot. The shot begins wide on the rooftop with <Subject 1> small in frame by the bench, looking out at the city. As the camera pushes forward like in <Video 1>, she turns her head toward camera, then smiles softly. The video ends on a medium-wide framing of her by the bench.
+
+DIRECTION
+Camera motion copied from <Video 1>: steady, slow, no shake. She moves at natural speed. No slow motion.
+
+AUDIO
+Light wind over the roof, distant city traffic, a faint train far away. No music, no dialogue.
+
+CONSTRAINTS
+Only one person. No on-screen text, no logos.

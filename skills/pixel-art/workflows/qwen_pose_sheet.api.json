@@ -1,0 +1,272 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Model"
+    },
+    "inputs": {
+      "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Text Encoder"
+    },
+    "inputs": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "VAE"
+    },
+    "inputs": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "QwenImage21Cache",
+    "_meta": {
+      "title": "Cache"
+    },
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "device": "auto",
+      "dtype": "default"
+    }
+  },
+  "12": {
+    "class_type": "ImageScaleToMaxDimension",
+    "_meta": {
+      "title": "Pose Sheet Scaled"
+    },
+    "inputs": {
+      "upscale_method": "lanczos",
+      "largest_size": 2048,
+      "image": [
+        "10",
+        0
+      ]
+    }
+  },
+  "11": {
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Character"
+    },
+    "inputs": {
+      "image": "example.png"
+    }
+  },
+  "5": {
+    "class_type": "TextEncodeQwenImage21",
+    "_meta": {
+      "title": "Prompt"
+    },
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "prompt": "",
+      "negative_prompt": "",
+      "resolution": 1024,
+      "vae": [
+        "3",
+        0
+      ],
+      "images.image_1": [
+        "12",
+        0
+      ],
+      "images.image_2": [
+        "11",
+        0
+      ]
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "Sampler"
+    },
+    "inputs": {
+      "seed": 42,
+      "steps": 25,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "4",
+        0
+      ],
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "5",
+        1
+      ],
+      "latent_image": [
+        "5",
+        2
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "Decode"
+    },
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "10": {
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Pose Sheet"
+    },
+    "inputs": {
+      "image": "example.png"
+    }
+  },
+  "50": {
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Pixel Size"
+    },
+    "inputs": {
+      "value": 1
+    }
+  },
+  "51": {
+    "class_type": "AIPixelArtEnhancer",
+    "_meta": {
+      "title": "Pixelate"
+    },
+    "inputs": {
+      "image": [
+        "8",
+        0
+      ],
+      "pixel_size": [
+        "50",
+        0
+      ],
+      "conversion_method": "most_frequent",
+      "color_quantization": 16,
+      "dithering_strength": 0.0,
+      "palette_extraction": "median_cut",
+      "color_matching_space": "rgb",
+      "contrast_boost": 1.0,
+      "saturation_boost": 1.0,
+      "preserve_details": true,
+      "anti_aliasing": false,
+      "batch_processing": true,
+      "color_similarity_threshold": 16,
+      "enable_ai_enhancement": false,
+      "noise_reduction": 0.5,
+      "edge_enhancement": 0.7
+    }
+  },
+  "52": {
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Inverse Pixel Size"
+    },
+    "inputs": {
+      "expression": "1 / a",
+      "values.a": [
+        "50",
+        0
+      ]
+    }
+  },
+  "53": {
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Raw"
+    },
+    "inputs": {
+      "filename_prefix": "pixel/sheet_raw",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  },
+  "54": {
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Preview"
+    },
+    "inputs": {
+      "filename_prefix": "pixel/sheet_preview",
+      "images": [
+        "51",
+        0
+      ]
+    }
+  },
+  "55": {
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Palette"
+    },
+    "inputs": {
+      "filename_prefix": "pixel/sheet_palette",
+      "images": [
+        "51",
+        2
+      ]
+    }
+  },
+  "56": {
+    "class_type": "ImageScaleBy",
+    "_meta": {
+      "title": "Downscale"
+    },
+    "inputs": {
+      "image": [
+        "51",
+        0
+      ],
+      "upscale_method": "nearest-exact",
+      "scale_by": [
+        "52",
+        0
+      ]
+    }
+  },
+  "57": {
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Pixel"
+    },
+    "inputs": {
+      "filename_prefix": "pixel/sheet",
+      "images": [
+        "56",
+        0
+      ]
+    }
+  }
+}
