@@ -1,0 +1,748 @@
+{
+  "categories": {
+    "blender-3d": "Blender and DCC 3D animation, rigging, cameras, simulation",
+    "game-engine": "Game-engine animation (Godot, Unity, Unreal, Roblox)",
+    "web-motion": "Web and UI motion (GSAP, Motion, anime.js, React Spring, scroll, page transitions, 3D web)",
+    "vector": "Vector animation (Lottie, Rive)",
+    "video-code": "Motion graphics and video as code (HyperFrames, huashu-motion, kinetic films, loops)",
+    "math-explainer": "Math and explainer animation (Manim)",
+    "sprite-2d": "2D sprites, sprite sheets and 2D animation",
+    "gif": "Animated GIFs",
+    "principles": "Animation principles, motion design theory and review",
+    "ai-video": "AI video generation (local models)"
+  },
+  "vendored": [
+    {
+      "slug": "scenario-labs",
+      "repo": "scenario-labs/skills",
+      "license": "MIT",
+      "ref": "65cdc363ac004173c644c0758265946c1fcdef22",
+      "note": "Expert Blender/DCC/engine skills with tested bx_*.py helper scripts. The Scenario MCP is optional (only used to fetch missing sibling skills). skills/scenario (the paid Scenario MCP service skill) is excluded on purpose.",
+      "paths": [
+        [
+          "skills/dcc/blender/scenario-blender-animation",
+          "blender-3d"
+        ],
+        [
+          "skills/dcc/blender/scenario-blender-rigging",
+          "blender-3d"
+        ],
+        [
+          "skills/dcc/blender/scenario-blender-previs-storyboard",
+          "blender-3d"
+        ],
+        [
+          "skills/dcc/blender/scenario-blender-expert",
+          "blender-3d"
+        ],
+        [
+          "skills/dcc/3dsmax/scenario-3dsmax-animation-rigging",
+          "blender-3d"
+        ],
+        [
+          "skills/dcc/maya/scenario-maya-animation",
+          "blender-3d"
+        ],
+        [
+          "skills/dcc/maya/scenario-maya-rigging",
+          "blender-3d"
+        ],
+        [
+          "skills/scenario-blender-2d-animation",
+          "sprite-2d"
+        ],
+        [
+          "skills/game-engines/godot/scenario-godot-animation",
+          "game-engine"
+        ],
+        [
+          "skills/game-engines/unity/scenario-unity-animation",
+          "game-engine"
+        ],
+        [
+          "skills/game-engines/unreal/scenario-unreal-animation",
+          "game-engine"
+        ],
+        [
+          "skills/game-engines/unreal/scenario-unreal-cinematics",
+          "game-engine"
+        ],
+        [
+          "skills/game-engines/roblox/scenario-roblox-animation",
+          "game-engine"
+        ],
+        [
+          "skills/scenario-kinetic-film",
+          "video-code"
+        ],
+        [
+          "skills/scenario-kinetic-music-video",
+          "video-code"
+        ],
+        [
+          "skills/scenario-motion-loops",
+          "video-code"
+        ],
+        [
+          "skills/scenario-sprite-animation",
+          "sprite-2d"
+        ],
+        [
+          "skills/scenario-video-to-motion",
+          "video-code"
+        ]
+      ],
+      "deps": [],
+      "exclude": [
+        "skills/scenario"
+      ]
+    },
+    {
+      "slug": "roble3-cc-blender",
+      "repo": "RobLe3/cc-blender-skill",
+      "license": "MIT",
+      "ref": "a2634b588e80265e796aa53f8ab178d75105c2af",
+      "note": "Built for a Blender MCP backend; without one, run the bpy code headless.",
+      "paths": [
+        [
+          "plugin/skills/blender-animation",
+          "blender-3d"
+        ],
+        [
+          "plugin/skills/animation-quality-gate",
+          "blender-3d"
+        ],
+        [
+          "plugin/skills/texture-state-animation",
+          "blender-3d"
+        ],
+        [
+          "plugin/skills/blender-cameras",
+          "blender-3d"
+        ],
+        [
+          "plugin/skills/orbital-hud-motion",
+          "video-code"
+        ]
+      ],
+      "deps": [
+        "plugin/skills/text-to-blender"
+      ]
+    },
+    {
+      "slug": "arjun988-blender",
+      "repo": "arjun988/blender-skills",
+      "license": "MIT",
+      "ref": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "note": "MCP-first planning guides; fallback is bpy scripts run headless.",
+      "paths": [
+        [
+          ".claude/skills/animation",
+          "blender-3d"
+        ],
+        [
+          ".claude/skills/rigging",
+          "blender-3d"
+        ],
+        [
+          ".claude/skills/camera-cinematography",
+          "blender-3d"
+        ],
+        [
+          ".claude/skills/physics-sim",
+          "blender-3d"
+        ],
+        [
+          ".claude/skills/cloth-sim",
+          "blender-3d"
+        ],
+        [
+          ".claude/skills/vfx-fx",
+          "blender-3d"
+        ],
+        [
+          ".claude/skills/stop-motion-craft-style",
+          "blender-3d"
+        ],
+        [
+          ".claude/skills/blender-director",
+          "blender-3d"
+        ]
+      ],
+      "deps": [
+        ".claude/skills/references/asset-pipeline.md",
+        ".claude/skills/references/mcp-integration.md",
+        ".claude/skills/references/mcp-tools.md",
+        ".claude/skills/references/naming-conventions.md",
+        ".claude/skills/references/polycount-budgets.md",
+        ".claude/skills/references/reference-analysis-template.md",
+        ".claude/skills/references/reference-image-match.md",
+        ".claude/skills/references/validation-checklist.md",
+        ".claude/skills/references/visual-match-checklist.md"
+      ]
+    },
+    {
+      "slug": "terminalskills",
+      "repo": "TerminalSkills/skills",
+      "license": "Apache-2.0",
+      "ref": "42289059901710441bfa8081c08c3a9f36b93f9c",
+      "note": "Single-file reference skills, one per tool.",
+      "paths": [
+        [
+          "skills/blender-animation",
+          "blender-3d"
+        ],
+        [
+          "skills/blender-motion-capture",
+          "blender-3d"
+        ],
+        [
+          "skills/gsap",
+          "web-motion"
+        ],
+        [
+          "skills/motion",
+          "web-motion"
+        ],
+        [
+          "skills/react-native-reanimated",
+          "web-motion"
+        ],
+        [
+          "skills/lottie",
+          "vector"
+        ],
+        [
+          "skills/rive",
+          "vector"
+        ],
+        [
+          "skills/hyperframes",
+          "video-code"
+        ],
+        [
+          "skills/remotion-video-toolkit",
+          "video-code"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "greensock-gsap",
+      "repo": "greensock/gsap-skills",
+      "license": "MIT",
+      "ref": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "note": "Official GSAP skills.",
+      "paths": [
+        [
+          "skills/gsap-core",
+          "web-motion"
+        ],
+        [
+          "skills/gsap-timeline",
+          "web-motion"
+        ],
+        [
+          "skills/gsap-scrolltrigger",
+          "web-motion"
+        ],
+        [
+          "skills/gsap-plugins",
+          "web-motion"
+        ],
+        [
+          "skills/gsap-utils",
+          "web-motion"
+        ],
+        [
+          "skills/gsap-react",
+          "web-motion"
+        ],
+        [
+          "skills/gsap-frameworks",
+          "web-motion"
+        ],
+        [
+          "skills/gsap-performance",
+          "web-motion"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "motion-dev",
+      "repo": "199-biotechnologies/motion-dev-animations-skill",
+      "license": "MIT",
+      "ref": "3feedfb4dba8adae40fc9a5f9a23e3dda2121205",
+      "note": "Motion (formerly Framer Motion) animations.",
+      "paths": [
+        [
+          ".",
+          "web-motion"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "freshtechbro-design",
+      "repo": "freshtechbro/claudedesignskills",
+      "license": "MIT",
+      "ref": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "note": "Library-by-library web animation and 3D web skills.",
+      "paths": [
+        [
+          "plugins/bundles/animation-components/skills/animated-component-libraries",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/animation-components/skills/animejs",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/animation-components/skills/react-spring-physics",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/animation-components/skills/scroll-reveal-libraries",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/animation-components/skills/lottie-animations",
+          "vector"
+        ],
+        [
+          "plugins/bundles/authoring-motion/skills/rive-interactive",
+          "vector"
+        ],
+        [
+          "plugins/bundles/authoring-motion/skills/spline-interactive",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/authoring-motion/skills/blender-web-pipeline",
+          "blender-3d"
+        ],
+        [
+          "plugins/bundles/core-3d-animation/skills/gsap-scrolltrigger",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/core-3d-animation/skills/motion-framer",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/core-3d-animation/skills/react-three-fiber",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/core-3d-animation/skills/threejs-webgl",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/extended-3d-scroll/skills/barba-js",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/extended-3d-scroll/skills/locomotive-scroll",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/extended-3d-scroll/skills/lightweight-3d-effects",
+          "web-motion"
+        ],
+        [
+          "plugins/bundles/extended-3d-scroll/skills/pixijs-2d",
+          "sprite-2d"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "lottiefiles-motion-design",
+      "repo": "LottieFiles/motion-design-skill",
+      "license": "MIT",
+      "ref": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "note": "Official LottieFiles motion design skill.",
+      "paths": [
+        [
+          "skills/motion-design",
+          "vector"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "diffusionstudio-lottie",
+      "repo": "diffusionstudio/lottie",
+      "license": "MIT",
+      "ref": "3c72912fad543897f90045ed4d355813837927fc",
+      "note": "Text to Lottie JSON.",
+      "paths": [
+        [
+          "skills/text-to-lottie",
+          "vector"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "uianimation-rive",
+      "repo": "uianimation/rive-skill",
+      "license": "MIT",
+      "ref": "a1f8a1cb2f45c3352cb9c6ce5a2c7d076cdcfd04",
+      "note": "Rive state machines; live .riv editing wants Rive MCP tooling.",
+      "paths": [
+        [
+          ".",
+          "vector"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "heygen-hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "license": "Apache-2.0",
+      "ref": "aa35fdb8cfec7fed45e52c2e797e2a9afd38845c",
+      "note": "HTML-to-video framework skills; needs Node >= 22 + FFmpeg and the hyperframes CLI (npx).",
+      "paths": [
+        [
+          "skills/hyperframes",
+          "video-code"
+        ],
+        [
+          "skills/hyperframes-cli",
+          "video-code"
+        ],
+        [
+          "skills/hyperframes-registry",
+          "video-code"
+        ],
+        [
+          "skills/remotion-to-hyperframes",
+          "video-code"
+        ],
+        [
+          "skills/media-use",
+          "video-code"
+        ],
+        [
+          "skills/reverse-any-video",
+          "video-code"
+        ],
+        [
+          "skills/slideshow",
+          "video-code"
+        ],
+        [
+          "skills/style-sampling",
+          "video-code"
+        ],
+        [
+          "skills/figma",
+          "video-code"
+        ],
+        [
+          ".agents/skills/motion-doctrine",
+          "principles"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "huashu-motion",
+      "repo": "alchaincyf/huashu-motion",
+      "license": "MIT",
+      "ref": "69b91953e2e895c5bc1326f2012f635ced481136",
+      "note": "Launch films with music; bin/om uses the full clone at ~/developer/huashu-motion when linked from there, else npx huashu-motion.",
+      "paths": [
+        [
+          "skills/huashu-motion",
+          "video-code"
+        ]
+      ],
+      "deps": [
+        "music/LICENSE.md"
+      ]
+    },
+    {
+      "slug": "manim-yusuke710",
+      "repo": "Yusuke710/manim-skill",
+      "license": "MIT",
+      "ref": "a0048d9e265499038f34a9aa58ff16d306b5034c",
+      "note": "3Blue1Brown-style videos with narration and subtitles.",
+      "paths": [
+        [
+          "skills/manim-skill",
+          "math-explainer"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "manim-adithya",
+      "repo": "adithya-s-k/manim_skill",
+      "license": "MIT",
+      "ref": "cef045011722d285692e3381d12d4d637da56e18",
+      "note": "Manim Community and ManimGL best practices plus a composer.",
+      "paths": [
+        [
+          "skills/manim-composer",
+          "math-explainer"
+        ],
+        [
+          "skills/manimce-best-practices",
+          "math-explainer"
+        ],
+        [
+          "skills/manimgl-best-practices",
+          "math-explainer"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "manim-awesome-skills",
+      "repo": "awesome-skills/manim-skill",
+      "license": "MIT",
+      "ref": "f8479fa475aace157f12a161519e4bb497a35fbf",
+      "note": "Large single Manim reference skill.",
+      "paths": [
+        [
+          ".",
+          "math-explainer"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "gamedev-skills",
+      "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "license": "Apache-2.0",
+      "ref": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
+      "note": "Engine animation skills (Godot 4.7, Unity).",
+      "paths": [
+        [
+          "skills/godot/godot-animation",
+          "game-engine"
+        ],
+        [
+          "skills/unity/unity-animation",
+          "game-engine"
+        ],
+        [
+          "skills/disciplines/camera-systems",
+          "game-engine"
+        ]
+      ],
+      "deps": [
+        "skills/godot/godot-nodes-scenes"
+      ]
+    },
+    {
+      "slug": "agent-sprite-forge",
+      "repo": "0x0funky/agent-sprite-forge",
+      "license": "MIT",
+      "ref": "7c9266a681eb78b0061fe3a497274b4576acf71a",
+      "note": "Sprite sheets and video-to-sprite; written for Codex image generation, adapt to local ComfyUI.",
+      "paths": [
+        [
+          "skills/generate2dsprite",
+          "sprite-2d"
+        ],
+        [
+          "skills/video2dsprite",
+          "sprite-2d"
+        ]
+      ],
+      "deps": [
+        "skills/codeart2d",
+        "skills/generate2dmap",
+        "skills/generate2dmedia"
+      ]
+    },
+    {
+      "slug": "anthropic-slack-gif",
+      "repo": "anthropics/skills",
+      "license": "Apache-2.0 (skill's own LICENSE.txt)",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "note": "Already installed globally as slack-gif-creator; vendored here for completeness.",
+      "license_file": "skills/slack-gif-creator/LICENSE.txt",
+      "paths": [
+        [
+          "skills/slack-gif-creator",
+          "gif"
+        ]
+      ],
+      "deps": []
+    },
+    {
+      "slug": "animation-principles",
+      "repo": "dylantarre/animation-principles",
+      "license": "MIT",
+      "ref": "83597134ba8ff59838270f94d7ac7282ffa3b54d",
+      "note": "144 small skills: the 12 principles of animation applied by domain, element, emotion, tool, time scale and problem.",
+      "paths": [
+        [
+          "skills",
+          "principles"
+        ]
+      ],
+      "deps": []
+    }
+  ],
+  "linked_only": [
+    {
+      "repo": "remotion-dev/skills",
+      "why": "no license; official Remotion skills (create, render, captions, studio, maps...)",
+      "install": "npx skills add remotion-dev/skills",
+      "category": "video-code"
+    },
+    {
+      "repo": "thedivergentai/Game-Dev-Agentic-Skills",
+      "why": "LGPL-3.0; godot-animation-player, godot-2d-animation",
+      "install": "clone and link the chosen skill folder",
+      "category": "game-engine"
+    },
+    {
+      "repo": "kevinbadi/blender-skills",
+      "why": "no license; blender-mcp product shots, camera animation, Mixamo retargeting",
+      "install": "clone; needs blender-mcp",
+      "category": "blender-3d"
+    },
+    {
+      "repo": "edemaistre/blender-expert-skills",
+      "why": "no license; 13 Blender 5.2 skills incl. rigging, animation, previs",
+      "install": "clone",
+      "category": "blender-3d"
+    },
+    {
+      "repo": "SpriteCook/skills",
+      "why": "needs the SpriteCook MCP service",
+      "install": "npx skills add SpriteCook/skills",
+      "category": "sprite-2d"
+    }
+  ],
+  "local": [
+    {
+      "name": "animate",
+      "category": "video-code",
+      "what": "procedural single-file canvas animation (explainer, history, story) with synthesized score, rendered to MP4"
+    },
+    {
+      "name": "huashu-motion",
+      "category": "video-code",
+      "what": "launch films and explainers as code with music; studio for point-at-frame edits"
+    },
+    {
+      "name": "remotion",
+      "category": "video-code",
+      "what": "Remotion (React) videos rendered locally; router for Remotion knowledge"
+    },
+    {
+      "name": "frontend-slides",
+      "category": "video-code",
+      "what": "animation-rich HTML presentations"
+    },
+    {
+      "name": "papercraft",
+      "category": "video-code",
+      "what": "pop-up papercraft scenes, games, animations and videos"
+    },
+    {
+      "name": "better-motion",
+      "category": "web-motion",
+      "what": "what should animate in a UI and exact duration/easing recipes"
+    },
+    {
+      "name": "reanimate",
+      "category": "web-motion",
+      "what": "clone an animation from a site, video, GIF or Lottie frame by frame and verify it"
+    },
+    {
+      "name": "web3d-integration-patterns",
+      "category": "web-motion",
+      "what": "combine three.js, GSAP ScrollTrigger, R3F, Motion and React Spring"
+    },
+    {
+      "name": "explain-interface",
+      "category": "web-motion",
+      "what": "explain how a site effect or animation was built"
+    },
+    {
+      "name": "animated-asset",
+      "category": "blender-3d",
+      "what": "rigged, animated voxel creature from a one-line idea (headless Blender, 13 clips)"
+    },
+    {
+      "name": "rpg-character",
+      "category": "blender-3d",
+      "what": "rigged voxel humanoid with a full RPG animation set"
+    },
+    {
+      "name": "full-character",
+      "category": "blender-3d",
+      "what": "any 3D character: mesh -> auto-rig -> text-to-motion clips -> game-ready GLB"
+    },
+    {
+      "name": "unimate-animate",
+      "category": "blender-3d",
+      "what": "text-to-animation for an already rigged GLB/FBX (UniMate)"
+    },
+    {
+      "name": "h3-reference-scenes",
+      "category": "blender-3d",
+      "what": "headless Blender reference scenes for MiniMax H3"
+    },
+    {
+      "name": "pixelcore",
+      "category": "sprite-2d",
+      "what": "lit, layered pixel-art scenes, loops and animated characters on a WebGL2 engine"
+    },
+    {
+      "name": "pixel-art",
+      "category": "sprite-2d",
+      "what": "pixel sprites and sprite sheets on ComfyUI"
+    },
+    {
+      "name": "slack-gif-creator",
+      "category": "gif",
+      "what": "animated GIFs sized for Slack"
+    },
+    {
+      "name": "minimax-h3-video",
+      "category": "ai-video",
+      "what": "local MiniMax H3 video with native audio (r2v, i2v, t2v)"
+    },
+    {
+      "name": "higgsfield-swapper",
+      "category": "ai-video",
+      "what": "character swap into a real clip on H3"
+    },
+    {
+      "name": "director",
+      "category": "ai-video",
+      "what": "direct a multi-shot generated episode end to end"
+    },
+    {
+      "name": "h3-prompt-writing",
+      "category": "ai-video",
+      "what": "write H3 video prompts"
+    },
+    {
+      "name": "game-vfx",
+      "category": "game-engine",
+      "what": "game VFX (particles, hit effects)"
+    },
+    {
+      "name": "godot-dev",
+      "category": "game-engine",
+      "what": "Godot 4 from the command line (AnimationPlayer included)"
+    },
+    {
+      "name": "threejs-game",
+      "category": "game-engine",
+      "what": "three.js browser games (animation mixer, clips)"
+    }
+  ]
+}
