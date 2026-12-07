@@ -676,31 +676,36 @@
       "name": "animated-asset",
       "category": "blender-3d",
       "what": "rigged, animated voxel creature from a one-line idea (headless Blender, 13 clips)",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/animated-asset"
     },
     {
       "name": "rpg-character",
       "category": "blender-3d",
       "what": "rigged voxel humanoid with a full RPG animation set",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/rpg-character"
     },
     {
       "name": "full-character",
       "category": "blender-3d",
       "what": "any 3D character: mesh -> auto-rig -> text-to-motion clips -> game-ready GLB",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/full-character"
     },
     {
       "name": "unimate-animate",
       "category": "blender-3d",
       "what": "text-to-animation for an already rigged GLB/FBX (UniMate)",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/unimate-animate"
     },
     {
       "name": "h3-reference-scenes",
       "category": "blender-3d",
       "what": "headless Blender reference scenes for MiniMax H3",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/h3-reference-scenes"
     },
     {
       "name": "pixelcore",
@@ -712,7 +717,8 @@
       "name": "pixel-art",
       "category": "sprite-2d",
       "what": "pixel sprites and sprite sheets on ComfyUI",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/pixel-art"
     },
     {
       "name": "slack-gif-creator",
@@ -724,43 +730,50 @@
       "name": "minimax-h3-video",
       "category": "ai-video",
       "what": "local MiniMax H3 video with native audio (r2v, i2v, t2v)",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/minimax-h3-video"
     },
     {
       "name": "higgsfield-swapper",
       "category": "ai-video",
       "what": "character swap into a real clip on H3",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/higgsfield-swapper"
     },
     {
       "name": "director",
       "category": "ai-video",
       "what": "direct a multi-shot generated episode end to end",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/director"
     },
     {
       "name": "h3-prompt-writing",
       "category": "ai-video",
       "what": "write H3 video prompts",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/h3-prompt-writing"
     },
     {
       "name": "game-vfx",
       "category": "game-engine",
       "what": "game VFX (particles, hit effects)",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/game-vfx"
     },
     {
       "name": "godot-dev",
       "category": "game-engine",
       "what": "Godot 4 from the command line (AnimationPlayer included)",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/godot-dev"
     },
     {
       "name": "threejs-game",
       "category": "game-engine",
       "what": "three.js browser games (animation mixer, clips)",
-      "author": "Aletech-Solutions"
+      "author": "Aletech-Solutions",
+      "path": "skills/threejs-game"
     }
   ],
   "own_handle": "Aletech-Solutions"

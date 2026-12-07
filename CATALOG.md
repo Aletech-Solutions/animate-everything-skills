@@ -4,21 +4,21 @@
 
 ## Made by [Aletech-Solutions](https://github.com/Aletech-Solutions)
 
-13 of the local skills are my own (installed in `~/.agents/skills`, not yet published):
+13 of the skills here are my own: published in this repo under `skills/<name>/` and installed globally in `~/.agents/skills`:
 
-- `animated-asset` (Blender and DCC 3D animation, rigging, cameras, simulation): rigged, animated voxel creature from a one-line idea (headless Blender, 13 clips)
-- `rpg-character` (Blender and DCC 3D animation, rigging, cameras, simulation): rigged voxel humanoid with a full RPG animation set
-- `full-character` (Blender and DCC 3D animation, rigging, cameras, simulation): any 3D character: mesh -> auto-rig -> text-to-motion clips -> game-ready GLB
-- `unimate-animate` (Blender and DCC 3D animation, rigging, cameras, simulation): text-to-animation for an already rigged GLB/FBX (UniMate)
-- `h3-reference-scenes` (Blender and DCC 3D animation, rigging, cameras, simulation): headless Blender reference scenes for MiniMax H3
-- `pixel-art` (2D sprites, sprite sheets and 2D animation): pixel sprites and sprite sheets on ComfyUI
-- `minimax-h3-video` (AI video generation (local models)): local MiniMax H3 video with native audio (r2v, i2v, t2v)
-- `higgsfield-swapper` (AI video generation (local models)): character swap into a real clip on H3
-- `director` (AI video generation (local models)): direct a multi-shot generated episode end to end
-- `h3-prompt-writing` (AI video generation (local models)): write H3 video prompts
-- `game-vfx` (Game-engine animation (Godot, Unity, Unreal, Roblox)): game VFX (particles, hit effects)
-- `godot-dev` (Game-engine animation (Godot, Unity, Unreal, Roblox)): Godot 4 from the command line (AnimationPlayer included)
-- `threejs-game` (Game-engine animation (Godot, Unity, Unreal, Roblox)): three.js browser games (animation mixer, clips)
+- `animated-asset` (`skills/animated-asset/`, Blender and DCC 3D animation, rigging, cameras, simulation): rigged, animated voxel creature from a one-line idea (headless Blender, 13 clips)
+- `rpg-character` (`skills/rpg-character/`, Blender and DCC 3D animation, rigging, cameras, simulation): rigged voxel humanoid with a full RPG animation set
+- `full-character` (`skills/full-character/`, Blender and DCC 3D animation, rigging, cameras, simulation): any 3D character: mesh -> auto-rig -> text-to-motion clips -> game-ready GLB
+- `unimate-animate` (`skills/unimate-animate/`, Blender and DCC 3D animation, rigging, cameras, simulation): text-to-animation for an already rigged GLB/FBX (UniMate)
+- `h3-reference-scenes` (`skills/h3-reference-scenes/`, Blender and DCC 3D animation, rigging, cameras, simulation): headless Blender reference scenes for MiniMax H3
+- `pixel-art` (`skills/pixel-art/`, 2D sprites, sprite sheets and 2D animation): pixel sprites and sprite sheets on ComfyUI
+- `minimax-h3-video` (`skills/minimax-h3-video/`, AI video generation (local models)): local MiniMax H3 video with native audio (r2v, i2v, t2v)
+- `higgsfield-swapper` (`skills/higgsfield-swapper/`, AI video generation (local models)): character swap into a real clip on H3
+- `director` (`skills/director/`, AI video generation (local models)): direct a multi-shot generated episode end to end
+- `h3-prompt-writing` (`skills/h3-prompt-writing/`, AI video generation (local models)): write H3 video prompts
+- `game-vfx` (`skills/game-vfx/`, Game-engine animation (Godot, Unity, Unreal, Roblox)): game VFX (particles, hit effects)
+- `godot-dev` (`skills/godot-dev/`, Game-engine animation (Godot, Unity, Unreal, Roblox)): Godot 4 from the command line (AnimationPlayer included)
+- `threejs-game` (`skills/threejs-game/`, Game-engine animation (Godot, Unity, Unreal, Roblox)): three.js browser games (animation mixer, clips)
 
 ## Blender and DCC 3D animation, rigging, cameras, simulation
 
@@ -47,13 +47,13 @@
 | `scenario-maya-animation` | Use when animating a character or prop in Maya through Python: a walk or run cycle, a jump or landing, a heavy lift, throw or punch, an acting or dialogue shot, lip… | `vendor/scenario-labs/skills/dcc/maya/scenario-maya-animation/SKILL.md` | scenario-labs/skills (MIT) |
 | `scenario-maya-rigging` | Use when rigging a character, creature or prop in Maya: "rig this character", placing or orienting joints, Orient Joint doing nothing, IK/FK switch and matching, pole… | `vendor/scenario-labs/skills/dcc/maya/scenario-maya-rigging/SKILL.md` | scenario-labs/skills (MIT) |
 
-Installed locally (global skills in `~/.agents/skills`, not vendored):
+Installed locally (global skills in `~/.agents/skills`; the ones with a `skills/…` path are also in this repo):
 
-- `animated-asset`: rigged, animated voxel creature from a one-line idea (headless Blender, 13 clips) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
-- `rpg-character`: rigged voxel humanoid with a full RPG animation set — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
-- `full-character`: any 3D character: mesh -> auto-rig -> text-to-motion clips -> game-ready GLB — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
-- `unimate-animate`: text-to-animation for an already rigged GLB/FBX (UniMate) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
-- `h3-reference-scenes`: headless Blender reference scenes for MiniMax H3 — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `animated-asset` (`skills/animated-asset/`): rigged, animated voxel creature from a one-line idea (headless Blender, 13 clips) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `rpg-character` (`skills/rpg-character/`): rigged voxel humanoid with a full RPG animation set — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `full-character` (`skills/full-character/`): any 3D character: mesh -> auto-rig -> text-to-motion clips -> game-ready GLB — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `unimate-animate` (`skills/unimate-animate/`): text-to-animation for an already rigged GLB/FBX (UniMate) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `h3-reference-scenes` (`skills/h3-reference-scenes/`): headless Blender reference scenes for MiniMax H3 — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
 
 Link only (not vendored):
 
@@ -73,11 +73,11 @@ Link only (not vendored):
 | `scenario-unreal-animation` | Use when a UE5 task involves characters in motion: "import FBX from Maya" with a skeleton, "retarget animations", IK Rig, IK Retargeter, feet sinking or floating after… | `vendor/scenario-labs/skills/game-engines/unreal/scenario-unreal-animation/SKILL.md` | scenario-labs/skills (MIT) |
 | `scenario-unreal-cinematics` | Use when making a trailer, cutscene, cinematic or short film in Unreal Engine 5.8 with Sequencer: shot lists, master and shot sequences, cameras, lenses, depth of… | `vendor/scenario-labs/skills/game-engines/unreal/scenario-unreal-cinematics/SKILL.md` | scenario-labs/skills (MIT) |
 
-Installed locally (global skills in `~/.agents/skills`, not vendored):
+Installed locally (global skills in `~/.agents/skills`; the ones with a `skills/…` path are also in this repo):
 
-- `game-vfx`: game VFX (particles, hit effects) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
-- `godot-dev`: Godot 4 from the command line (AnimationPlayer included) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
-- `threejs-game`: three.js browser games (animation mixer, clips) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `game-vfx` (`skills/game-vfx/`): game VFX (particles, hit effects) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `godot-dev` (`skills/godot-dev/`): Godot 4 from the command line (AnimationPlayer included) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `threejs-game` (`skills/threejs-game/`): three.js browser games (animation mixer, clips) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
 
 Link only (not vendored):
 
@@ -112,7 +112,7 @@ Link only (not vendored):
 | `gsap-timeline` | Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user… | `vendor/greensock-gsap/skills/gsap-timeline/SKILL.md` | greensock/gsap-skills (MIT) |
 | `gsap-utils` | Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp,… | `vendor/greensock-gsap/skills/gsap-utils/SKILL.md` | greensock/gsap-skills (MIT) |
 
-Installed locally (global skills in `~/.agents/skills`, not vendored):
+Installed locally (global skills in `~/.agents/skills`; the ones with a `skills/…` path are also in this repo):
 
 - `better-motion`: what should animate in a UI and exact duration/easing recipes
 - `reanimate`: clone an animation from a site, video, GIF or Lottie frame by frame and verify it
@@ -153,7 +153,7 @@ Installed locally (global skills in `~/.agents/skills`, not vendored):
 | `scenario-motion-loops` | Use when someone wants seamless looping motion graphics for video in their own brand colors: animated backgrounds behind titles, filler for the dead seconds between AI… | `vendor/scenario-labs/skills/scenario-motion-loops/SKILL.md` | scenario-labs/skills (MIT) |
 | `scenario-video-to-motion` | Use when turning a reference video into 3D character animation through the Scenario MCP: markerless motion capture from a phone clip or generated performance,… | `vendor/scenario-labs/skills/scenario-video-to-motion/SKILL.md` | scenario-labs/skills (MIT) |
 
-Installed locally (global skills in `~/.agents/skills`, not vendored):
+Installed locally (global skills in `~/.agents/skills`; the ones with a `skills/…` path are also in this repo):
 
 - `animate`: procedural single-file canvas animation (explainer, history, story) with synthesized score, rendered to MP4 — by [cth9191](https://github.com/cth9191)
 - `huashu-motion`: launch films and explainers as code with music; studio for point-at-frame edits — by [alchaincyf](https://github.com/alchaincyf)
@@ -185,10 +185,10 @@ Link only (not vendored):
 | `scenario-blender-2d-animation` | Use when a 2D side-scroller shot, platformer cutscene, game trailer or parallax animation has to be built in Blender from Scenario-generated pictures (flat image cards,… | `vendor/scenario-labs/skills/scenario-blender-2d-animation/SKILL.md` | scenario-labs/skills (MIT) |
 | `scenario-sprite-animation` | Use when animating 2D game art with Scenario: walk, idle or attack cycles in 4 or 8 directions, isometric sprite sheets, animated GIFs, frame-by-frame pixel art… | `vendor/scenario-labs/skills/scenario-sprite-animation/SKILL.md` | scenario-labs/skills (MIT) |
 
-Installed locally (global skills in `~/.agents/skills`, not vendored):
+Installed locally (global skills in `~/.agents/skills`; the ones with a `skills/…` path are also in this repo):
 
 - `pixelcore`: lit, layered pixel-art scenes, loops and animated characters on a WebGL2 engine — by [xikhar](https://github.com/xikhar)
-- `pixel-art`: pixel sprites and sprite sheets on ComfyUI — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `pixel-art` (`skills/pixel-art/`): pixel sprites and sprite sheets on ComfyUI — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
 
 Link only (not vendored):
 
@@ -200,7 +200,7 @@ Link only (not vendored):
 |---|---|---|---|
 | `slack-gif-creator` | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated… | `vendor/anthropic-slack-gif/skills/slack-gif-creator/SKILL.md` | anthropics/skills (Apache-2.0) |
 
-Installed locally (global skills in `~/.agents/skills`, not vendored):
+Installed locally (global skills in `~/.agents/skills`; the ones with a `skills/…` path are also in this repo):
 
 - `slack-gif-creator`: animated GIFs sized for Slack — by [anthropics](https://github.com/anthropics)
 
@@ -356,9 +356,9 @@ Installed locally (global skills in `~/.agents/skills`, not vendored):
 
 ## AI video generation (local models)
 
-Installed locally (global skills in `~/.agents/skills`, not vendored):
+Installed locally (global skills in `~/.agents/skills`; the ones with a `skills/…` path are also in this repo):
 
-- `minimax-h3-video`: local MiniMax H3 video with native audio (r2v, i2v, t2v) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
-- `higgsfield-swapper`: character swap into a real clip on H3 — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
-- `director`: direct a multi-shot generated episode end to end — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
-- `h3-prompt-writing`: write H3 video prompts — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `minimax-h3-video` (`skills/minimax-h3-video/`): local MiniMax H3 video with native audio (r2v, i2v, t2v) — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `higgsfield-swapper` (`skills/higgsfield-swapper/`): character swap into a real clip on H3 — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `director` (`skills/director/`): direct a multi-shot generated episode end to end — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
+- `h3-prompt-writing` (`skills/h3-prompt-writing/`): write H3 video prompts — by [Aletech-Solutions](https://github.com/Aletech-Solutions) (mine)
