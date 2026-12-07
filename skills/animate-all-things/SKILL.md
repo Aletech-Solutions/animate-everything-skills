@@ -49,7 +49,7 @@ skill's own relative links (`references/…`, `../other-skill/…`, `scripts/…
 
 ### Made by Aletech-Solutions (github.com/Aletech-Solutions)
 
-The user's own skills, tuned to this machine; first choice when one fits: `animated-asset`, `rpg-character`, `full-character`, `unimate-animate`, `h3-reference-scenes`, `pixel-art`, `minimax-h3-video`, `higgsfield-swapper`, `director`, `h3-prompt-writing`, `game-vfx`, `godot-dev`, `threejs-game`.
+The user's own skills, tuned to this machine (published in this repo under `skills/<name>/`); first choice when one fits: `animated-asset`, `rpg-character`, `full-character`, `unimate-animate`, `h3-reference-scenes`, `pixel-art`, `minimax-h3-video`, `higgsfield-swapper`, `director`, `h3-prompt-writing`, `game-vfx`, `godot-dev`, `threejs-game`.
 
 ### Blender and DCC 3D animation, rigging, cameras, simulation
 
